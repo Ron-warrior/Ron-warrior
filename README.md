@@ -1,6 +1,6 @@
 # Rohan
 
-Student in Ireland. I build games, tools, a Linux desktop distro and AI apps in Rust and more.
+Student in Ireland. I build games, tools, a Linux desktop distro and AI apps in Rust and other languages.
 
 ## Public projects
 
@@ -10,11 +10,12 @@ Student in Ireland. I build games, tools, a Linux desktop distro and AI apps in 
 - **[minecraftjs-26-3-web](https://github.com/Ron-warrior/minecraftjs-26-3-web)** — Minecraft 26.3 in the browser. Singleplayer, WebGPU first with WebGL 2 fallback. [Play](https://ron-warrior.github.io/minecraftjs-26-3-web/)
 - **[PocoCast](https://github.com/Ron-warrior/PocoCast)** — Cast files, links, P2P streams and YouTube from an Android phone to an Apple TV over AirPlay.
 
-## Private work
+## rusk (private)
 
-These repositories are private. They are listed here for reference.
+A standalone Rust desktop and Android AI coding app with a phone-first UI, local chats and an OpenAI-compatible engine. The repository is private.
 
-- **rusk** — A standalone AI coding app for desktop and Android, written in Rust. Phone-first UI, local chats, OpenAI-compatible engine. GPL-3.0-only.
+## Other private work
+
 - **Parashurama** — A third-person 3D action game in Rust. Parashurama holds a stone arena against waves of Kshatriya raiders.
 - **leaving-cert-study** — An installable Leaving Cert Computer Science and Spanish study app built with Astro and Svelte: notes, question banks, timed mocks, flashcards, search, themes and offline audio.
 - **leaving-cert-study-rushed** — A rushed fork of leaving-cert-study that adds Maths, Physics, Accounting and English.
@@ -24,6 +25,6 @@ These repositories are private. They are listed here for reference.
 
 ## How I work
 
-- **From scratch where it matters.** A Rust inference engine, an AirPlay sender, a Linux distribution and a 3D game, built against the real protocol or spec instead of a wrapper.
+- **From scratch where it matters.** A Rust inference engine, an AirPlay sender, a Linux distribution and a 3D game, built directly against the real protocol or spec.
 - **Measured, not claimed.** Numbers carry the command that produced them. Features that have not run on real hardware say so.
 - **Small and clear.** Each project starts with a README that says what works, what does not, and what to try first.
